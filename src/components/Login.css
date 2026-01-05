@@ -1,0 +1,74 @@
+.icon92{
+    color: black;
+    border: 1px solid #cac5c5;
+    border-radius: 27px 27px;
+    margin-left: 538px;
+    margin-top: -2px;
+}
+.log2 h1{
+    text-align: center;
+}
+.container.log3{
+    border: 1px solid #cac5c5;
+    border-radius: 10px 10px 0px 0px;
+    width: 41%;
+    margin-top: 25px;
+}
+.log4 p{
+    font-weight: bold;
+}
+.container.log5{
+    border: 1px solid #cac5c5;
+    width: 41%;
+    padding: 27px;
+}
+.log10{
+    width: 100%;
+    border-radius: 10px 10px ;
+    padding: 10px;
+}
+.log13{
+    width: 100%;
+    border-radius: 10px 10px ;
+    padding: 10px;
+}
+.container.log14{
+    border: 1px solid #cac5c5;
+    width: 41%;
+    padding: 10px;
+}
+a.btn140{
+    margin-left: 300px;
+    margin-top: 10px;
+    color: red;
+    text-decoration: underline;
+}
+a.btn141{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 457px;
+    margin-top: -62px;
+    width: 121px;
+}
+.container.log16{
+    border: 1px solid #cac5c5;
+    width: 41%;
+    padding: 0px;
+    border-radius: 0px 0px 10px 10px;
+}
+.log17 p{
+    text-align: center;
+     margin-left: -94px;
+     margin-top: 12px;
+}
+a.btn142{
+    color: white;
+    border: 2px solid #cac5c5;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 375px;
+    margin-top: -79px;
+    width: 121px;
+}

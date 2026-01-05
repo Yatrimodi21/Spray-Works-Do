@@ -1,0 +1,2685 @@
+body{
+    overflow-x: hidden;
+}
+a.btn6{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+}
+.main{
+    background-image: url('https://www.fragrancex.com/blog/wp-content/uploads/2023/03/tom-ford-perfume-scaled.jpeg');
+    background-size: cover;
+    height: 550px;
+    color: white;
+}
+.main4{
+    margin-top: 97px;
+}
+a.btn7{
+    color: white;
+    font-size: 17px; 
+}
+.main4 h1{
+    font-weight: bold;
+    font-size: 50px;
+}
+.icon{
+    font-size: 30px;
+}
+.icon1{
+    font-size: 30px;
+    margin-top: 36px;
+}
+.main8 p{
+    margin-left:39px;
+    margin-top: -35px;
+}
+.main8 span{
+    display: flex;
+     margin-top: -19px;
+     margin-left: 38px;
+    font-size: 13px;
+}
+.icon2{
+    font-size: 30px;
+    margin-top: 36px;
+}
+.main10 p{
+    margin-left:39px;
+    margin-top: -35px;
+}
+.main10 span{
+    display: flex;
+     margin-top: -19px;
+     margin-left: 38px;
+    font-size: 13px;
+}
+.icon3{
+    font-size: 30px;
+    margin-top: 36px;
+}
+.main12 p{
+    margin-left:39px;
+    margin-top: -35px;
+}
+.main12 span{
+    display: flex;
+     margin-top: -19px;
+     margin-left: 38px;
+    font-size: 13px;
+}
+.part5{
+    margin-top: 97px;
+}
+a.btn8{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    
+}
+a.btn9{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 10px;
+}
+.part8{
+    margin-top: 68px;
+    margin-left: 165px;
+}
+.part8 img{
+    height: 300px;
+}
+.part9{
+    margin-left: 104px;
+    font-weight: bold;
+}
+a.btn10{
+    margin-top: -17px;
+    margin-left: -11px;
+    font-weight: bold;
+}
+.part10 h1{
+    margin-left: 70px;
+    margin-top: 60px;
+}
+.icon4{
+    margin-left: 734px;
+}
+.card1{
+    border: 2px solid black;
+}
+.card1 img{
+    width:104%;
+    margin-top: 59px;
+}
+.card2{
+    border: 2px solid black;
+    margin-left: 60px;
+}
+.card2 img{
+    width:104%;
+    margin-top: 59px;
+}
+.card3{
+    border: 2px solid black;
+     margin-left: 60px;
+}
+.card3 img{
+    width:104%;
+    margin-top: 59px;
+}
+.card4{
+    border: 2px solid black;
+     margin-left: 60px;
+}
+.card4 img{
+    width:104%;
+    margin-top: 59px;
+}
+.card5{
+    border: 2px solid black;
+     margin-left: 60px;
+}
+.card5 img{
+    width:104%;
+    margin-top: 59px;
+}
+.part11{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+}
+.port1{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port1 span{
+    margin-left: 10px;
+}
+.icon5{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -23px;
+}
+.icon6{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -23px;
+    top: 64px;
+}
+.icon7{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -23px        ;
+    top: 86px;
+}
+.part11{
+    margin-left: 10px;
+    margin-top: 30px;
+}
+.part12 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part13 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part13 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part15{
+    margin-left: 10px;
+}
+.g{
+    width: 10%;
+}
+.btn11{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part17{
+    margin-left: 10px;
+}
+.part19{
+    margin-left: 10px;
+}
+.part19 p{
+    text-decoration: line-through;
+}
+.part19 span{
+    margin-top: 10px;
+}
+a.btn12{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part21{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+
+.port2{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port2 span{
+    margin-left: 7px;
+}
+.icon8{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -26px;
+}
+.icon9{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 64px;
+}
+.icon10{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 86px;
+}
+.part22 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part23 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part23 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part25{
+    margin-left: 10px;
+}
+.h{
+    width: 10%;
+}
+.btn13{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part27{
+    margin-left: 10px;
+}
+.part29{
+    margin-left: 10px;
+}
+a.btn14{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part31{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port3{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port3 span{
+    margin-left: 7px;
+}
+.icon11{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -26px;
+}
+.icon12{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 64px;
+}
+.icon13{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 86px;
+}
+.part32 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part33 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part33 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part35{
+    margin-left: 10px;
+}
+.i{
+    width: 10%;
+}
+.btn15{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part37{
+    margin-left: 10px;
+}
+.part39{
+    margin-left: 10px;
+}
+.part39 p{
+    text-decoration: line-through;
+}
+a.btn16{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part41{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port4{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port4 span{
+    margin-left: 7px;
+}
+.icon14{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -26px;
+}
+.icon15{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 64px;
+}
+.icon16{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 86px;
+}
+.part42 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part43 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part43 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part45{
+    margin-left: 10px;
+}
+.j{
+    width: 10%;
+}
+.btn17{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part47{
+    margin-left: 10px;
+}
+.part49{
+    margin-left: 10px;
+}
+a.btn18{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part51{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port5{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port5 span{
+    margin-left: 7px;
+}
+.icon17{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -26px;
+}
+.icon18{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 64px;
+}
+.icon19{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 86px;
+}
+.part52 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part53 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part53 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part55{
+    margin-left: 10px;
+}
+.k{
+    width: 10%;
+}
+.btn19{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part57{
+    margin-left: 10px;
+}
+.part59{
+    margin-left: 10px;
+}
+.part59 p{
+    text-decoration: line-through;
+}
+a.btn20{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part61{
+    width: 100%;
+    text-align: center;
+    background-image: url('https://wallpaperaccess.com/full/2084598.jpg');
+    background-size: cover;
+    height: 500px;
+    color: white;
+    margin-top: 36px;
+}
+.part62 span{
+    width: 100%;
+    float: left;
+    margin-top: 260px;
+}
+.icon20{
+    font-size: 30px;
+    color: white;
+}
+button.btn22{
+    color: white;
+    background: black;
+    margin-top: 48px;
+    margin-left: 10px;
+}
+button.btn23{
+    color: white;
+    background: black;
+    margin-top: 48px;
+    margin-left: 10px;
+}
+button.btn24{
+    color: white;
+    background: black;
+    margin-top: 48px;
+    margin-left: 10px;
+}
+.part65{
+    padding-top: 48px;
+}
+.part71{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port6{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port6 span{
+    margin-left: 7px;
+}
+.icon21{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -26px;
+}
+.icon22{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 64px;
+}
+.icon23{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -26px;
+    top: 86px;  
+}
+.part72 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part73 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part73 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part75{
+    margin-left: 10px;
+}
+.l{
+    width: 10%;
+}
+.btn25{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part77{
+    margin-left: 10px;
+}
+.part79{
+    margin-left: 10px;
+}
+.part79 p{
+    text-decoration: line-through;
+}
+a.btn26{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part81{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port7{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port7 span{
+    margin-left: 7px;
+}
+.icon24{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon25{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon26{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part82 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part83 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part83 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part85{
+    margin-left: 10px;
+}
+.m{
+    width: 10%;
+}
+.btn27{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part87{
+    margin-left: 10px;
+}
+.part89{
+    margin-left: 10px;
+}
+.part89 p{
+    text-decoration: line-through;
+}
+a.btn28{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part91{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port8{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port8 span{
+    margin-left: 7px;
+}
+.icon27{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon28{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon29{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part92 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part93 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part93 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part95{
+    margin-left: 10px;
+}
+.n{
+    width: 10%;
+}
+.btn29{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+}
+.part97{
+    margin-left: 10px;
+}
+.part99{
+    margin-left: 10px;
+}
+.part99 p{
+    text-decoration: line-through;
+}
+a.btn30{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part101{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port9{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port9 span{
+    margin-left: 7px;
+}
+.icon30{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon31{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon32{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part102 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part103 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part103 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part105{
+    margin-left: 10px;
+}
+.o{
+    width: 10%;
+}
+.btn31{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part107{
+    margin-left: 10px;
+}
+.part109{
+    margin-left: 10px;
+}
+.part109 p{
+    text-decoration: line-through;
+}
+a.btn32{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part111{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port10{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port10 span{
+    margin-left: 7px;
+}
+.icon33{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon34{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon35{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part112 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part113 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part113 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part115{
+    margin-left: 10px;
+}
+.p{
+    width: 10%;
+}
+.btn33{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part117{
+    margin-left: 10px;
+}
+.part119{
+    margin-left: 10px;
+}
+a.btn34{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part121{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port11{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port11 span{
+    margin-left: 7px;
+}
+.icon36{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon37{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon38{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part122 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part123 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part123 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part125{
+    margin-left: 10px;
+}
+.q{
+    width: 10%;
+}
+.btn35{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part127{
+    margin-left: 10px;
+}
+.part129{
+    margin-left: 10px;
+}
+.part129 p{
+    text-decoration: line-through;
+}
+a.btn36{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part131{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port12{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port12 span{
+    margin-left: 7px;
+}
+.icon39{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon40{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon41{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part132 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part133 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part133 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part135{
+    margin-left: 10px;
+}
+.r{
+    width: 10%;
+}
+.btn37{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part137{
+    margin-left: 10px;
+}
+.part139{
+    margin-left: 10px;
+}
+.part139 p{
+    text-decoration: line-through;
+}
+a.btn38{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part141{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port13{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port13 span{
+    margin-left: 7px;
+}
+.icon42{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon43{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon44{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part142 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part143 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part143 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part145{
+    margin-left: 10px;
+}
+.s{
+    width: 10%;
+}
+.btn39{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+}
+.part147{
+    margin-left: 10px;
+}
+.part149{
+    margin-left: 10px;
+}
+.part149 p{
+    text-decoration: line-through;
+}
+a.btn40{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part151{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port14{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port14 span{
+    margin-left: 7px;
+}
+.icon45{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon46{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon47{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part152 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part153 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part153 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part155{
+    margin-left: 10px;
+}
+.t{
+    width: 10%;
+}
+.btn41{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part157{
+    margin-left: 10px;
+}
+.part159{
+    margin-left: 10px;
+}
+.part159 p{
+    text-decoration: line-through;
+}
+a.btn42{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part161{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port15{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port15 span{
+    margin-left: 7px;
+}
+.icon48{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon49{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon50{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part162 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part163 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part163 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part165{
+    margin-left: 10px;
+}
+.u{
+    width: 10%;
+}
+.btn43{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part167{
+    margin-left: 10px;
+}
+.part169{
+    margin-left: 10px;
+}
+.part169 p{
+    text-decoration: line-through;
+}
+a.btn44{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part171{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port16{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port16 span{
+    margin-left: 7px;
+}
+.icon51{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon52{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon53{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part172 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part173 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part173 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part175{
+    margin-left: 10px;
+}
+.v{
+    width: 10%;
+}
+.btn45{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part177{
+    margin-left: 10px;
+}
+.part179{
+    margin-left: 10px;
+}
+.part179 p{
+    text-decoration: line-through;
+}
+a.btn46{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part181{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port17{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port17 span{
+    margin-left: 7px;
+}
+.icon54{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon55{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon56{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part182 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part183 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part183 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part185{
+    margin-left: 10px;
+}
+.w{
+    width: 10%;
+}
+.btn47{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part187{
+    margin-left: 10px;
+}
+.part189{
+    margin-left: 10px;
+}
+.part189 p{
+    text-decoration: line-through;
+}
+a.btn48{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part191{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port18{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port18 span{
+    margin-left: 7px;
+}
+.icon57{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon58{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon59{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part192 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part193 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part193 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part195{
+    margin-left: 10px;
+}
+.x{
+    width: 10%;
+}
+.btn49{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+}
+.part197{
+    margin-left: 10px;
+}
+.part199{
+    margin-left: 10px;
+}
+.part199 p{
+    text-decoration: line-through;
+}
+a.btn50{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part201{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port19{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port19 span{
+    margin-left: 7px;
+}
+.icon60{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon61{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon62{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part202 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part203 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part203 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part205{
+    margin-left: 10px;
+}
+.y{
+    width: 10%;
+}
+.btn51{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part207{
+    margin-left: 10px;
+}
+.part209{
+    margin-left: 10px;
+}
+.part209 p{
+    text-decoration: line-through;
+}
+a.btn52{
+    color: white;
+    border: 2px solid black ;
+    background: black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.part211{
+    border: 1px solid black;
+    border-radius: 4px 4px;
+    width: 110%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 492px;
+}
+.port20{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port20 span{
+    margin-left: 7px;
+}
+.icon63{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: -25px;
+}
+.icon64{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 64px;
+}
+.icon65{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: -25px;
+    top: 86px;
+}
+.part212 img{
+    width: 80%;
+    margin-left: 19px;
+}
+.part213 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part213 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part215{
+    margin-left: 10px;
+}
+.z{
+    width: 10%;
+}
+.btn53{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+}
+.part217{
+    margin-left: 10px;
+}
+.part219{
+    margin-left: 10px;
+}
+.part219 p{
+    text-decoration: line-through;
+}
+a.btn54{
+    color: white;
+    border: 2px solid Grey ;
+    background:Grey;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+}
+.sheet3{
+    border:1px solid black;
+    border-radius:27px 27px;
+    background-image: url('https://sprays-workdo.myshopify.com/cdn/shop/files/card-img-1.png?v=1700133774');
+    background-size: cover;
+    height: 350px;
+    color: white;
+}
+.sheet3 p{
+width: 50%;
+}
+.sheet3 h1{
+    font-size: 24px;
+    margin-top: 25px;
+}
+a.btn55{
+    margin-top: 153px;
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: white;
+}
+.sheet1{
+    margin-top: 40px;
+}
+.sheet4{
+    margin-left: 40px;
+}
+.sheet5{
+    background-image: url('https://sprays-workdo.myshopify.com/cdn/shop/files/card-img-2.png?v=1700133773');
+    background-size: cover;
+    height: 350px;
+    color: white;
+    border: 1px solid transparent;
+    font-size: 12px;
+    padding-left: 8px;
+    padding-top: 38px;
+}
+.sheet5 h1{
+    font-size: 26px;
+}
+a.btn56{
+    margin-top: 153px;
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: white;
+}
+.sheet6{
+    background-image: url('https://sprays-workdo.myshopify.com/cdn/shop/files/card-img-3.png?v=1700133773');
+    background-size: cover;
+    height: 350px;
+    color: white;
+    border: 1px solid transparent;
+    font-size: 12px;
+    padding-left: 8px;
+    padding-top: 38px;
+}
+.sheet6 h1{
+    font-size: 26px;
+}
+a.btn57{
+    margin-top: 153px;
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: white;
+}
+.sheet7{
+    background-image: url('https://sprays-workdo.myshopify.com/cdn/shop/files/card-img-2.png?v=1700133773');
+    background-size: cover;
+    height: 350px;
+    color: white;
+    border: 1px solid transparent;
+    font-size: 12px;
+    padding-left: 8px;
+    padding-top: 38px;
+}
+.sheet7 h1{
+    font-size: 26px;
+}
+a.btn58{
+    margin-top: 153px;
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: white;
+}
+.sheet10{
+    padding-top: 130px;
+}
+a.btn59{
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: white;
+    color: black;
+    width: 15%;
+}
+a.btn60{
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: white;
+    color: black;
+    margin-left: 10px;
+    width: 15%;
+}
+a.btn61{
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    background-color: black;
+    color: white;
+    margin-top: 17px;
+}
+.sheet11{
+    padding-top: 80px;
+}
+.part221{
+    border: 1px solid black;
+    border-radius: 15px 15px;
+    width: 102%;
+    margin-left: 10px;
+    margin-top: 30px;
+    height: 400px;
+}
+.port21{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port21 span{
+    margin-left: 7px;
+}
+.icon66{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: 0;
+}
+.icon67{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 0;
+    top: 64px;
+}
+.icon68{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 0;
+    top: 86px;
+}
+.part222 img{
+    width: 50%;
+    margin-left: 70px;
+}
+.part223 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part223 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part225{
+    margin-left: 10px;
+}
+.z1{
+    width: 10%;
+}
+.btn62{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part227{
+    margin-left: 10px;
+}
+.part229{
+    margin-left: 10px;
+}
+.part229 p{
+    text-decoration: line-through;
+}
+a.btn63{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+    margin-top: -17px;
+}
+.part231{
+    border: 1px solid black;
+    border-radius: 15px 15px;
+    width: 102%;
+    margin-left: -7px;
+    margin-top: 30px;
+    height: 400px;
+}
+.port22{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port22 span{
+    margin-left: 7px;
+}
+.icon69{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: 14px;
+}
+.icon70{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 64px;
+}
+.icon71{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 86px;
+}
+.part232 img{
+    width: 50%;
+    margin-left: 70px;
+}
+.part233 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part233 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part235{
+    margin-left: 10px;
+}
+.z2{
+    width: 10%;
+}
+.btn64{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part237{
+    margin-left: 10px;
+}
+.part239{
+    margin-left: 10px;
+}
+.part239 p{
+    text-decoration: line-through;
+}
+a.btn65{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+    margin-top: -17px;
+}
+.part241{
+    border: 1px solid black;
+    border-radius: 15px 15px;
+    width: 102%;
+    margin-left: -7px;
+    margin-top: 30px;
+    height: 400px;
+}
+.port23{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port23 span{
+    margin-left: 7px;
+}
+.icon72{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: 14px;
+}
+.icon73{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 64px;
+}
+.icon74{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 86px;
+}
+.part242 img{
+    width: 50%;
+    margin-left: 70px;
+}
+.part243 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part243 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part245{
+    margin-left: 10px;
+}
+.z3{
+    width: 10%;
+}
+.btn66{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part247{
+    margin-left: 10px;
+}
+.part249{
+    margin-left: 10px;
+}
+.part249 p{
+    text-decoration: line-through;
+}
+a.btn67{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+    margin-top: -17px;
+}
+.part251{
+    border: 1px solid black;
+    border-radius: 15px 15px;
+    width: 102%;
+    margin-left: -7px;
+    margin-top: 30px;
+    height: 400px;
+}
+.port24{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port24 span{
+    margin-left: 7px;
+}
+.icon75{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: 14px;
+}
+.icon76{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 64px;
+}
+.icon77{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 86px;
+}
+.part252 img{
+    width: 50%;
+    margin-left: 70px;
+}
+.part253 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part253 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part255{
+    margin-left: 10px;
+}
+.z4{
+    width: 10%;
+}
+.btn68{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part257{
+    margin-left: 10px;
+}
+.part259{
+    margin-left: 10px;
+}
+.part259 p{
+    text-decoration: line-through;
+}
+a.btn69{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+    margin-top: -17px;
+}
+.part261{
+    border: 1px solid black;
+    border-radius: 15px 15px;
+    width: 102%;
+    margin-left: -7px;
+    margin-top: 30px;
+    height: 400px;
+}
+.port25{
+    border: 1px solid black;
+    width: 15%;
+    border-radius: 15px 15px ;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.port25 span{
+    margin-left: 7px;
+}
+.icon78{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    top: 1;
+    height: 19px;
+    right: 14px;
+}
+.icon79{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 64px;
+}
+.icon80{
+    border: 1px solid black;
+    width: 9%;
+    position:absolute;
+    height: 19px;
+    right: 14px;
+    top: 86px;
+}
+.part262 img{
+    width: 50%;
+    margin-left: 70px;
+}
+.part263 span{
+    margin-left: 17px;
+    font-size: 17px;
+}
+.part263 p{
+    margin-left: 17px;
+    font-size: 25px;
+}
+.part265{
+    margin-left: 10px;
+}
+.z5{
+    width: 10%;
+}
+.btn70{
+    margin-top: -5px;
+    width: 14rem;
+    border-radius: 10px 10px;
+    padding: 4px 8px;
+    margin-left: 10px;
+}
+.part267{
+    margin-left: 10px;
+}
+.part269{
+    margin-left: 10px;
+}
+.part269 p{
+    text-decoration: line-through;
+}
+a.btn71{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 58px;
+    margin-top: -17px;
+}
+.sheet12{
+    margin-top:81px;
+}
+.sheet15 img{
+    width: 100%;
+    margin-top: -12px;
+}
+a.btn72{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 217px;
+    margin-top: -17px;
+}
+a.btn73{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 0px;
+    margin-top: 10px;
+}
+.sheet16 p{
+    margin-top: 32px;
+}
+.sheet18{
+    text-align: center;
+    margin-top: 72px;
+}
+.sheet18 p{
+    width: 50%;
+    margin-left: 326px;
+}
+.btn.btn74{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 167px;
+    margin-top: -4px;
+}
+.sheet19{
+    border: 1px solid black;
+    border-radius: 27px 27px;
+    width: 35%;
+    margin-left: 410px;
+}
+.sheet19 input{
+    border: none;
+    margin-left: 33px;
+    padding: 12px;
+}
+.sheet19 button{
+    margin-left: 164px;
+    margin-top: -4px;
+}
+.sheet21{
+    text-align: center;
+    margin-top: 50px;
+    width: 50%;
+    margin-left: 320px;
+}
+.sheet25{
+    width:18rem;
+    border-radius: 10px 10px;
+}
+.sheet25 img{
+    width: 18rem;
+    height: 170px;
+    border-radius: 10px 10px 0px 0px;
+     border: 1px solid black;
+}
+.sheet26{
+    border: 1px solid #e8e8e8;
+    border-radius: 0px 0px 10px 10px;
+}
+.sheet26 span,h4,p,a{
+    margin-left: 10px;
+}
+.sheet26 h6{
+    width: 50%;
+    margin-left:160px ;
+    margin-top: -37px;
+}
+a.btn75{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 11px;
+    margin-top: 10px;
+}
+.sheet27{
+    width:18rem;
+    border-radius: 10px 10px;
+}
+.sheet27 img{
+    width: 18rem;
+    height: 170px;
+    border-radius: 10px 10px 0px 0px;
+     border: 1px solid black;
+}
+.sheet28{
+    border: 1px solid #e8e8e8;
+    border-radius: 0px 0px 10px 10px;
+}
+.sheet28 span,h4,p,a{
+    margin-left: 10px;
+}
+.sheet28 h6{
+    width: 50%;
+    margin-left:160px ;
+    margin-top: -37px;
+}
+a.btn76{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 11px;
+    margin-top: 10px;
+}
+.sheet29{
+    width:18rem;
+    border-radius: 10px 10px;
+}
+.sheet29 img{
+    width: 18rem;
+    height: 170px;
+    border-radius: 10px 10px 0px 0px;
+     border: 1px solid black;
+}
+.sheet30{
+    border: 1px solid #e8e8e8;
+    border-radius: 0px 0px 10px 10px;
+}
+.sheet30 span,h4,p,a{
+    margin-left: 10px;
+}
+.sheet30 h6{
+    width: 50%;
+    margin-left:160px ;
+    margin-top: -37px;
+}
+a.btn77{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 11px;
+    margin-top: 10px;
+}
+.sheet31{
+    width:18rem;
+    border-radius: 10px 10px;
+}
+.sheet31 img{
+    width: 18rem;
+    height: 170px;
+    border-radius: 10px 10px 0px 0px;
+     border: 1px solid black;
+}
+.sheet32{
+    border: 1px solid #e8e8e8;
+    border-radius: 0px 0px 10px 10px;
+}
+.sheet32 span,h4,p,a{
+    margin-left: 10px;
+}
+.sheet32 h6{
+    width: 50%;
+    margin-left:160px ;
+    margin-top: -37px;
+}
+a.btn78{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 11px;
+    margin-top: 10px;
+}
+.sheet33{
+    width:18rem;
+    border-radius: 10px 10px;
+}
+.sheet33 img{
+    width: 18rem;
+    height: 170px;
+    border-radius: 10px 10px 0px 0px;
+     border: 1px solid black;
+}
+.sheet34{
+    border: 1px solid #e8e8e8;
+    border-radius: 0px 0px 10px 10px;
+}
+.sheet34 span,h4,p,a{
+    margin-left: 10px;
+}
+.sheet34 h6{
+    width: 50%;
+    margin-left:160px ;
+    margin-top: -37px;
+}
+a.btn79{
+    color: white;
+    border: 2px solid black ;
+    background:black;
+    border-radius: 27px 27px;
+    margin-left: 11px;
+    margin-top: 10px;
+}
+.sheet35{
+    margin-top: 30px;
+}
+.sheet36{
+    margin-top: 10px;
+}
+.sheet38{
+    width: 92%;
+    border: 1px solid black;
+    border-radius: 10px 10px;
+}
+.sheet39 img{
+    width: 78%;
+   height: 90px;
+   margin-top: 15px;
+}
+.sheet40{
+    display: flex;
+}
+.sheet41{
+    margin-top: 8px;
+}
+.sheet41 h4{
+    margin-left: -28px;
+}
+.sheet42{
+    margin-left: 107px;
+    margin-top: 8px;
+}
+.sheet42 p{
+    margin-left: -209px;
+    margin-top: 15px;
+    width: 176%;
+}
+.sheet42 h5{
+    margin-left: -208px;
+}
+.sheet44{
+    width: 92%;
+    border: 1px solid black;
+    border-radius: 10px 10px;
+}
+.sheet45 img{
+    width: 78%;
+   height: 90px;
+   margin-top: 15px;
+}
+.sheet46{
+    display: flex;
+}
+.sheet47{
+    margin-top: 8px;
+}
+.sheet47 h4{
+    margin-left: -28px;
+}
+.sheet48{
+    margin-left: 107px;
+    margin-top: 8px;
+}
+.sheet48 p{
+    margin-left: -268px;
+    margin-top: 15px;
+    width: 234%;
+}
+.sheet48 h5{
+    margin-left: -268px;
+}
+.sheet50{
+    width: 92%;
+    border: 1px solid black;
+    border-radius: 10px 10px;
+}
+.sheet51 img{
+    width: 78%;
+   height: 90px;
+   margin-top: 15px;
+}
+.sheet52{
+    display: flex;
+}
+.sheet53{
+    margin-top: 8px;
+}
+.sheet53 h4{
+    margin-left: -28px;
+}
+.sheet54{
+    margin-left: 107px;
+    margin-top: 8px;
+}
+.sheet54 p{
+    margin-left: -268px;
+    margin-top: 15px;
+    width: 234%;
+}
+.sheet54 h5{
+    margin-left: -268px;
+}
